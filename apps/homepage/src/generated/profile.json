@@ -62,7 +62,8 @@
           "href": "https://www.researchgate.net/publication/414096650_The_Hodge_Conjecture_for_Odd-Degree_Fermat_Fourfolds"
         }
       ],
-      "featured": false
+      "featured": false,
+      "aiGenerated": true
     },
     {
       "id": "low-t-coefficients-valley-delta",
@@ -75,7 +76,8 @@
           "href": "https://www.researchgate.net/publication/414096843_Low-t_Coefficients_of_the_Valley_Delta_Conjecture"
         }
       ],
-      "featured": false
+      "featured": false,
+      "aiGenerated": true
     },
     {
       "id": "resolutions-linear-p-cyclic-quotient-singularities",

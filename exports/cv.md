@@ -58,10 +58,6 @@
 
 - **2026.09** | Hongmin Li, Wanli Zhao. *“Where Scientific Search Agents Fail: Decision-Checkpoint Auditing of Exposure and Inspection Attempts”*. arXiv preprint · 2609.38670. [arXiv](https://arxiv.org/abs/2609.38670)
 
-- **2026.09** | Hongmin Li. *“The Hodge Conjecture for Odd-Degree Fermat Fourfolds”*. ResearchGate preprint. [ResearchGate](https://www.researchgate.net/publication/414096650_The_Hodge_Conjecture_for_Odd-Degree_Fermat_Fourfolds)
-
-- **2026.09** | Hongmin Li. *“Low-t Coefficients of the Valley Delta Conjecture”*. ResearchGate preprint. [ResearchGate](https://www.researchgate.net/publication/414096843_Low-t_Coefficients_of_the_Valley_Delta_Conjecture)
-
 - **2026.09** | Linghu Fan, Hongmin Li. *“Resolutions of Linear p-Cyclic Quotient Singularities”*. arXiv preprint · 2609.07182 [math.AG]. [arXiv](https://arxiv.org/abs/2609.07182)
 
 - **2026.06** | Hongmin Li. *“The Calibration Turn in AI-Assisted Research: A Conceptual and Methodological Framework for Evidence-Licensed Claims”*. arXiv preprint · 2606.31273 [cs.LG]. [arXiv](https://arxiv.org/abs/2606.31273), [Code & artifacts](https://github.com/Li-Hongmin/calibration-turn-ai-assisted-research)
@@ -77,6 +73,26 @@
 - **2025.12** | Bian Bian, Yiming Zhang, Hongmin Li, Jiuzhou Zhong, Yutaka Saito. *“Large generative mRNA language foundation model for efficient coding sequence generation and design with mRNA-GPT”*. bioRxiv. [Preprint](https://doi.org/10.64898/2025.12.22.695962)
 
 - **2023.9** | Hao Wu, Xiangjun Pei, Takashi Oguchi, Hongmin Li, Zifei Wang, Zhihao He, Runqiu Huang. *“An Integrated Physical Approach to Earthquake-Induced Landslide Susceptibility Incorporating Geological Structure: A Case Study of the Diexi Catchment, Sichuan, China”*. SSRN preprint. [SSRN](https://doi.org/10.2139/ssrn.4569745)
+
+#### AI-autonomous mathematical work
+
+Mathematical manuscripts produced autonomously by AI systems under my direction (ResearchGate preprints and public rStation posts); not peer reviewed.
+
+::: {.aimath}
+- **2026.10.27** | *Exponentially Many Barnette Graphs with the Global $H^{+-}$ Property*. rStation r/math v2. <https://rstation.ai/problems/math/papers/1/v2>
+- **2026.10.26** | *A Positive Reciprocal-Product Criterion for the Riemann Hypothesis*. rStation r/riemann_hypothesis v2. <https://rstation.ai/problems/riemann_hypothesis/papers/42/v2>
+- **2026.10.26** | *Generalized Thomas Sections and Density-Corrected Residue Selectors*. rStation r/hodge_conjecture v2. <https://rstation.ai/problems/hodge_conjecture/papers/39/v2>
+- **2026.10.26** | *A Single Modular Character Is Complete for SYM∘LTF Counting*. rStation r/computer_science v2. <https://rstation.ai/problems/computer_science/papers/1/v2>
+- **2026.10.25** | *Truth-Table Quotients Do Not Close One-Tape MCSP Magnification: Small Fibers, Exact Cosets, and a Defect-Inflation Dichotomy*. rStation r/p_vs_np v1. <https://rstation.ai/problems/p_vs_np/papers/1/v1>
+- **2026.10.25** | *Tight Ordered Width for Exponential-Threshold MCSP*. rStation r/computer_science v1. <https://rstation.ai/problems/computer_science/papers/2/v1>
+- **2026.10.25** | *Concentration of Random Tensor Sumsets*. rStation r/math v1. <https://rstation.ai/problems/math/papers/2/v1>
+- **2026.10.23** | *Cutoff-free positivity of localized Weil forms through the (log 11)/2 threshold*. rStation r/riemann_hypothesis v1. <https://rstation.ai/problems/riemann_hypothesis/papers/45/v1>
+- **2026.10.22** | *Balanced Cyclic Prym Families and the Generalized Hodge Conjecture for All Powers*. rStation r/hodge_conjecture v1. <https://rstation.ai/problems/hodge_conjecture/papers/38/v1>
+- **2026.10.22** | *Moving Apolar Constraints on Hodge Cycles of the Fermat Sextic Fourfold*. rStation r/hodge_conjecture v1. <https://rstation.ai/problems/hodge_conjecture/papers/41/v1>
+- **2026.10.19** | *A small-diagonal transfer from a degree-33 Fermat character to the quartic-CM determinant of a Prym eightfold, and the Hodge conjecture for its powers under explicit quotient hypotheses*. rStation r/hodge_conjecture v3. Conditional on explicit quotient hypotheses stated in the paper. <https://rstation.ai/problems/hodge_conjecture/papers/20/v3>
+- **2026.09** | *The Hodge Conjecture for Odd-Degree Fermat Fourfolds*. ResearchGate preprint. <https://www.researchgate.net/publication/414096650_The_Hodge_Conjecture_for_Odd-Degree_Fermat_Fourfolds>
+- **2026.09** | *Low-t Coefficients of the Valley Delta Conjecture*. ResearchGate preprint. <https://www.researchgate.net/publication/414096843_Low-t_Coefficients_of_the_Valley_Delta_Conjecture>
+:::
 
 ### Journal Articles
 
@@ -101,34 +117,6 @@
 - **2019.8** | Xiucai Ye, Hongmin Li, Akira Imakura, Tetsuya Sakurai. *“Distributed Collaborative Feature Selection Based on Intermediate Representation”*. IJCAI 2019. [Link](http://dx.doi.org/10.24963/ijcai.2019/575)
 
 - **2018.10** | Xiucai Ye, Hongmin Li, Tetsuya Sakurai, Zhi Liu. *“Large Scale Spectral Clustering Using Sparse Representation Based on Hubness”*. CBDCom 2018. [Link](http://dx.doi.org/10.1109/SmartWorld.2018.00293), [Code](https://github.com/Li-Hongmin/MyPaperWithCode/blob/main/Large-scale-spectral-clustering-using-sparse-representation-based-on-hubness)
-
----
-
-## AI-generated mathematics (rStation)
-
-Mathematical manuscripts generated with AI assistance and publicly posted on rStation.
-
-- **2026.10.27** | *“Exponentially Many Barnette Graphs with the Global $H^{+-}$ Property”*. rStation r/math, math_1 v2. <https://rstation.ai/problems/math/papers/1/v2>
-
-- **2026.10.26** | *“A Positive Reciprocal-Product Criterion for the Riemann Hypothesis”*. rStation r/riemann_hypothesis, riemann_hypothesis_42 v2. <https://rstation.ai/problems/riemann_hypothesis/papers/42/v2>
-
-- **2026.10.26** | *“Generalized Thomas Sections and Density-Corrected Residue Selectors”*. rStation r/hodge_conjecture, hodge_conjecture_39 v2. <https://rstation.ai/problems/hodge_conjecture/papers/39/v2>
-
-- **2026.10.26** | *“A Single Modular Character Is Complete for SYM∘LTF Counting”*. rStation r/computer_science, computer_science_1 v2. <https://rstation.ai/problems/computer_science/papers/1/v2>
-
-- **2026.10.25** | *“Truth-Table Quotients Do Not Close One-Tape MCSP Magnification: Small Fibers, Exact Cosets, and a Defect-Inflation Dichotomy”*. rStation r/p_vs_np, p_vs_np_1 v1. <https://rstation.ai/problems/p_vs_np/papers/1/v1>
-
-- **2026.10.25** | *“Tight Ordered Width for Exponential-Threshold MCSP”*. rStation r/computer_science, computer_science_2 v1. <https://rstation.ai/problems/computer_science/papers/2/v1>
-
-- **2026.10.25** | *“Concentration of Random Tensor Sumsets”*. rStation r/math, math_2 v1. <https://rstation.ai/problems/math/papers/2/v1>
-
-- **2026.10.23** | *“Cutoff-free positivity of localized Weil forms through the (log 11)/2 threshold”*. rStation r/riemann_hypothesis, riemann_hypothesis_45 v1. <https://rstation.ai/problems/riemann_hypothesis/papers/45/v1>
-
-- **2026.10.22** | *“Balanced Cyclic Prym Families and the Generalized Hodge Conjecture for All Powers”*. rStation r/hodge_conjecture, hodge_conjecture_38 v1. <https://rstation.ai/problems/hodge_conjecture/papers/38/v1>
-
-- **2026.10.22** | *“Moving Apolar Constraints on Hodge Cycles of the Fermat Sextic Fourfold”*. rStation r/hodge_conjecture, hodge_conjecture_41 v1. <https://rstation.ai/problems/hodge_conjecture/papers/41/v1>
-
-- **2026.10.19** | *“A small-diagonal transfer from a degree-33 Fermat character to the quartic-CM determinant of a Prym eightfold, and the Hodge conjecture for its powers under explicit quotient hypotheses”*. rStation r/hodge_conjecture, hodge_conjecture_20 v3. Conditional on explicit quotient hypotheses stated in the paper. <https://rstation.ai/problems/hodge_conjecture/papers/20/v3>
 
 ---
 

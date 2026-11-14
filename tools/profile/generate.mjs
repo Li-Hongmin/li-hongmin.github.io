@@ -14,7 +14,7 @@ function renderTimeline(items) {
   }).join("\n");
 }
 
-function renderPublications(publications) {
+function renderPublications(publications, aiBlock = "") {
   const categories = [
     ["book", "Books"],
     ["preprint", "Preprints"],
@@ -22,7 +22,7 @@ function renderPublications(publications) {
     ["conference", "Conference Papers"],
   ];
   return categories.map(([category, heading]) => {
-    const records = publications.filter((publication) => publication.category === category)
+    const records = publications.filter((publication) => publication.category === category && !publication.aiGenerated)
       .sort((a, b) => b.date.localeCompare(a.date, undefined, { numeric: true }));
     if (!records.length) return "";
     const rows = records.map((publication) => {
@@ -30,18 +30,17 @@ function renderPublications(publications) {
       const resources = links(publication.links);
       return `- **${publication.date}** | ${authors}*“${publication.title}”*. ${publication.venue}.${resources ? ` ${resources}` : ""}`;
     });
-    return `### ${heading}\n\n${rows.join("\n\n")}`;
+    return `### ${heading}\n\n${rows.join("\n\n")}${category === "preprint" ? aiBlock : ""}`;
   }).filter(Boolean).join("\n\n");
 }
 
-function renderAiMathematics(ai) {
-  if (!ai?.items?.length) return "";
-  const rows = [...ai.items].sort((a, b) => b.date.localeCompare(a.date, undefined, { numeric: true })).map((item) => {
-    const title = item.title;
-    const qualifier = item.qualifier ? ` ${item.qualifier}.` : "";
-    return `- **${item.date}** | *“${title}”*. rStation ${item.board}, ${item.paperId} ${item.version}.${qualifier} ${item.links.map((l) => `<${l.href}>`).join(" ")}`;
-  });
-  return `\n\n---\n\n## AI-generated mathematics (rStation)\n\nMathematical manuscripts generated with AI assistance and publicly posted on rStation.\n\n${rows.join("\n\n")}`;
+function renderAiMathematics(ai, publications = []) {
+  const preprints = publications.filter((p) => p.aiGenerated).map((p) => ({ date: p.date, line: `*${p.title}*. ${p.venue}. ${p.links.map((l) => `<${l.href}>`).join(" ")}` }));
+  const posts = (ai?.items ?? []).map((item) => ({ date: item.date, line: `*${item.title}*. rStation ${item.board} ${item.version}.${item.qualifier ? ` ${item.qualifier}.` : ""} ${item.links.map((l) => `<${l.href}>`).join(" ")}` }));
+  const rows = [...preprints, ...posts].sort((a, b) => b.date.localeCompare(a.date, undefined, { numeric: true }))
+    .map((r) => `- **${r.date}** | ${r.line}`);
+  if (!rows.length) return "";
+  return `\n\n#### AI-autonomous mathematical work\n\nMathematical manuscripts produced autonomously by AI systems under my direction (ResearchGate preprints and public rStation posts); not peer reviewed.\n\n::: {.aimath}\n${rows.join("\n")}\n:::`;
 }
 
 function renderCv(profile) {
@@ -52,7 +51,7 @@ function renderCv(profile) {
   const affiliation = (item) => `${item.organization}${item.links?.[0] ? ` ([${item.links[0].label}](${item.links[0].href}))` : ""}`;
   const skillSections = Object.entries(data.skills).map(([heading, items]) => `### ${heading}\n${bulletList(items)}`).join("\n\n");
 
-  return `# ${cv.title}\n\n**Email:** ${data.email.replace("@", "[at]")}\n\n**Primary Affiliation:** ${affiliation(primary)}\n\n**Guest Affiliation:** ${affiliation(guest)}\n\n---\n\n## Research Interests\n\n${bulletList(data.researchInterests)}\n\n---\n\n## Education\n\n${renderTimeline(data.education)}\n\n---\n\n## Academic & industry appointments\n\n${renderTimeline(data.experience)}\n\n---\n\n## Research funding & computing support\n\n${renderTimeline(data.grants)}\n\n---\n\n## Publications\n\n${renderPublications(data.publications)}${renderAiMathematics(data.aiMathematics)}\n\n---\n\n## Conference presentations\n\n${renderTimeline(data.activities)}\n\n---\n\n## Peer Review Activities\n\n${renderTimeline(data.peerReview)}\n\n---\n\n## Honors & fellowships\n\n${renderTimeline(data.awards)}\n\n---\n\n## Skills\n\n${skillSections}\n`;
+  return `# ${cv.title}\n\n**Email:** ${data.email.replace("@", "[at]")}\n\n**Primary Affiliation:** ${affiliation(primary)}\n\n**Guest Affiliation:** ${affiliation(guest)}\n\n---\n\n## Research Interests\n\n${bulletList(data.researchInterests)}\n\n---\n\n## Education\n\n${renderTimeline(data.education)}\n\n---\n\n## Academic & industry appointments\n\n${renderTimeline(data.experience)}\n\n---\n\n## Research funding & computing support\n\n${renderTimeline(data.grants)}\n\n---\n\n## Publications\n\n${renderPublications(data.publications, renderAiMathematics(data.aiMathematics, data.publications))}\n\n---\n\n## Conference presentations\n\n${renderTimeline(data.activities)}\n\n---\n\n## Peer Review Activities\n\n${renderTimeline(data.peerReview)}\n\n---\n\n## Honors & fellowships\n\n${renderTimeline(data.awards)}\n\n---\n\n## Skills\n\n${skillSections}\n`;
 }
 
 function renderHomepageProfile(publicProfile) {

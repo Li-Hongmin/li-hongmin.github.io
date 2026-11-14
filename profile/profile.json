@@ -81,7 +81,8 @@
         "category": "preprint",
         "authors": [
           "Hongmin Li"
-        ]
+        ],
+        "aiGenerated": true
       },
       {
         "id": "low-t-coefficients-valley-delta",
@@ -98,7 +99,8 @@
         "category": "preprint",
         "authors": [
           "Hongmin Li"
-        ]
+        ],
+        "aiGenerated": true
       },
       {
         "id": "resolutions-linear-p-cyclic-quotient-singularities",
@@ -1165,8 +1167,12 @@
     {
       "id": "evidence-antigravity-2026",
       "targetId": "google-antigravity-science-2026",
-      "fields": ["date"],
-      "sources": ["current-cv"],
+      "fields": [
+        "date"
+      ],
+      "sources": [
+        "current-cv"
+      ],
       "note": "Notification email from antigravity-science-support@google.com, 2026-11-03: six-month upgraded access active until 2027-05-03. Non-cash service access."
     },
     {
