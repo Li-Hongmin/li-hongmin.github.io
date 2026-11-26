@@ -1,0 +1,15 @@
+{
+  "significance": {
+    "complete": ["Complete result for a named problem", "具名问题的完整结果"],
+    "general": ["General theorem or method", "一般性定理或方法"],
+    "restricted": ["Restricted case or rigorous bound", "子情形或严格界"],
+    "tool": ["Verification or research tool", "核验或整理工具"],
+    "unclassified": ["Scope not classified", "成果范围待分类"]
+  },
+  "verification": {
+    "platform-ai": ["Platform AI review", "平台 AI 评审"],
+    "reproduced": ["Independent computational reproduction", "独立计算复现"],
+    "human": ["Documented independent human verification", "有记录的独立人工核验"],
+    "journal": ["Journal peer review", "期刊同行评审"]
+  }
+}

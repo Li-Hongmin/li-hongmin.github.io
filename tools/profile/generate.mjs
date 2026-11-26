@@ -23,7 +23,7 @@ function renderPublications(publications, aiBlock = "") {
   ];
   return categories.map(([category, heading]) => {
     const records = publications.filter((publication) => publication.category === category && !publication.aiGenerated)
-      .sort((a, b) => b.date.localeCompare(a.date, undefined, { numeric: true }));
+      .sort((a, b) => b.date.replaceAll('-', '.').localeCompare(a.date.replaceAll('-', '.'), undefined, { numeric: true }));
     if (!records.length) return "";
     const rows = records.map((publication) => {
       const authors = publication.authors?.length ? `${publication.authors.join(", ")}. ` : "";
@@ -37,7 +37,7 @@ function renderPublications(publications, aiBlock = "") {
 function renderAiMathematics(ai, publications = []) {
   const preprints = publications.filter((p) => p.aiGenerated).map((p) => ({ date: p.date, line: `*${p.title}*. ${p.venue}. ${p.links.map((l) => `<${l.href}>`).join(" ")}` }));
   const posts = (ai?.items ?? []).map((item) => ({ date: item.date, line: `*${item.title}*. rStation ${item.board} ${item.version}.${item.qualifier ? ` ${item.qualifier}.` : ""} ${item.links.map((l) => `<${l.href}>`).join(" ")}` }));
-  const rows = [...preprints, ...posts].sort((a, b) => b.date.localeCompare(a.date, undefined, { numeric: true }))
+  const rows = [...preprints, ...posts].sort((a, b) => b.date.replaceAll('-', '.').localeCompare(a.date.replaceAll('-', '.'), undefined, { numeric: true }))
     .map((r) => `- **${r.date}** | ${r.line}`);
   if (!rows.length) return "";
   return `\n\n#### AI-autonomous mathematical work\n\nMathematical manuscripts produced autonomously by AI systems under my direction (ResearchGate preprints and public rStation posts); not peer reviewed.\n\n::: {.aimath}\n${rows.join("\n")}\n:::`;

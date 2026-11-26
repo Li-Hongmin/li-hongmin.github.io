@@ -1,3 +1,4 @@
+import researchLabels from "./research-labels.json";
 import generatedProfile from "../generated/profile.json";
 
 export type ExternalLink = { label: string; href: string };
@@ -26,6 +27,9 @@ export type AiMathematicsItem = {
   paperId: string;
   version: string;
   qualifier?: string;
+  authors?: string[];
+  significance?: keyof typeof researchLabels.significance;
+  verification?: keyof typeof researchLabels.verification;
   links: ExternalLink[];
 };
 export type AiMathematics = { summary: string; disclosure: string; profileHref: string; items: AiMathematicsItem[] };

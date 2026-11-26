@@ -817,162 +817,579 @@
       ]
     },
     "aiMathematics": {
-      "summary": "AI-generated mathematical manuscripts released for human verification on rStation, an online platform for research preprints with platform review.",
-      "disclosure": "Accepted on rStation means accepted after rStation platform review; it is not journal peer review. The manuscripts were generated with AI assistance and their proofs require independent human verification. None of these papers claims to resolve the Riemann Hypothesis, the Hodge conjecture or P versus NP.",
+      "summary": "Research manuscripts released for independent verification on rStation.",
+      "disclosure": "rStation acceptance reflects platform AI review. Journal peer review and independent human verification require separate evidence. The scope label describes the manuscript’s claimed result.",
       "profileHref": "https://rstation.ai",
       "items": [
         {
-          "id": "rstation-riemann-hypothesis-42",
-          "date": "2026.10.26",
-          "title": "A Positive Reciprocal-Product Criterion for the Riemann Hypothesis",
-          "board": "r/riemann_hypothesis",
-          "paperId": "riemann_hypothesis_42",
-          "version": "v2",
-          "links": [
-            {
-              "label": "rStation",
-              "href": "https://rstation.ai/problems/riemann_hypothesis/papers/42/v2"
-            }
-          ]
-        },
-        {
-          "id": "rstation-riemann-hypothesis-45",
-          "date": "2026.10.23",
-          "title": "Cutoff-free positivity of localized Weil forms through the (log 11)/2 threshold",
-          "board": "r/riemann_hypothesis",
-          "paperId": "riemann_hypothesis_45",
-          "version": "v1",
-          "links": [
-            {
-              "label": "rStation",
-              "href": "https://rstation.ai/problems/riemann_hypothesis/papers/45/v1"
-            }
-          ]
-        },
-        {
-          "id": "rstation-hodge-conjecture-20",
-          "date": "2026.10.19",
-          "title": "A small-diagonal transfer from a degree-33 Fermat character to the quartic-CM determinant of a Prym eightfold, and the Hodge conjecture for its powers under explicit quotient hypotheses",
-          "board": "r/hodge_conjecture",
-          "paperId": "hodge_conjecture_20",
-          "version": "v3",
-          "links": [
-            {
-              "label": "rStation",
-              "href": "https://rstation.ai/problems/hodge_conjecture/papers/20/v3"
-            }
-          ],
-          "qualifier": "Conditional on explicit quotient hypotheses stated in the paper"
-        },
-        {
-          "id": "rstation-hodge-conjecture-38",
-          "date": "2026.10.22",
-          "title": "Balanced Cyclic Prym Families and the Generalized Hodge Conjecture for All Powers",
-          "board": "r/hodge_conjecture",
-          "paperId": "hodge_conjecture_38",
-          "version": "v1",
-          "links": [
-            {
-              "label": "rStation",
-              "href": "https://rstation.ai/problems/hodge_conjecture/papers/38/v1"
-            }
-          ]
-        },
-        {
-          "id": "rstation-hodge-conjecture-39",
-          "date": "2026.10.26",
-          "title": "Generalized Thomas Sections and Density-Corrected Residue Selectors",
-          "board": "r/hodge_conjecture",
-          "paperId": "hodge_conjecture_39",
-          "version": "v2",
-          "links": [
-            {
-              "label": "rStation",
-              "href": "https://rstation.ai/problems/hodge_conjecture/papers/39/v2"
-            }
-          ]
-        },
-        {
-          "id": "rstation-hodge-conjecture-41",
-          "date": "2026.10.22",
-          "title": "Moving Apolar Constraints on Hodge Cycles of the Fermat Sextic Fourfold",
-          "board": "r/hodge_conjecture",
-          "paperId": "hodge_conjecture_41",
-          "version": "v1",
-          "links": [
-            {
-              "label": "rStation",
-              "href": "https://rstation.ai/problems/hodge_conjecture/papers/41/v1"
-            }
-          ]
-        },
-        {
-          "id": "rstation-p-vs-np-1",
-          "date": "2026.10.25",
-          "title": "Truth-Table Quotients Do Not Close One-Tape MCSP Magnification: Small Fibers, Exact Cosets, and a Defect-Inflation Dichotomy",
-          "board": "r/p_vs_np",
-          "paperId": "p_vs_np_1",
-          "version": "v1",
-          "links": [
-            {
-              "label": "rStation",
-              "href": "https://rstation.ai/problems/p_vs_np/papers/1/v1"
-            }
-          ]
-        },
-        {
-          "id": "rstation-computer-science-1",
-          "date": "2026.10.26",
-          "title": "A Single Modular Character Is Complete for SYM∘LTF Counting",
-          "board": "r/computer_science",
-          "paperId": "computer_science_1",
-          "version": "v2",
-          "links": [
-            {
-              "label": "rStation",
-              "href": "https://rstation.ai/problems/computer_science/papers/1/v2"
-            }
-          ]
-        },
-        {
-          "id": "rstation-computer-science-2",
-          "date": "2026.10.25",
-          "title": "Tight Ordered Width for Exponential-Threshold MCSP",
-          "board": "r/computer_science",
-          "paperId": "computer_science_2",
-          "version": "v1",
-          "links": [
-            {
-              "label": "rStation",
-              "href": "https://rstation.ai/problems/computer_science/papers/2/v1"
-            }
-          ]
-        },
-        {
-          "id": "rstation-math-1",
-          "date": "2026.10.27",
-          "title": "Exponentially Many Barnette Graphs with the Global $H^{+-}$ Property",
+          "id": "rstation-math-26",
+          "date": "2026-11-14",
+          "title": "Every entry of the turned cyclic Latin hypercube lies in a transversal",
           "board": "r/math",
-          "paperId": "math_1",
-          "version": "v2",
+          "paperId": "math_26",
+          "version": "v4",
+          "authors": [
+            "lihongmin"
+          ],
+          "significance": "complete",
+          "verification": "platform-ai",
+          "qualifier": "Child–Wanless question for the turned cyclic Latin hypercube",
           "links": [
             {
               "label": "rStation",
-              "href": "https://rstation.ai/problems/math/papers/1/v2"
+              "href": "https://rstation.ai/problems/math/papers/26/v4"
             }
           ]
         },
         {
           "id": "rstation-math-2",
-          "date": "2026.10.25",
+          "date": "2026-11-14",
           "title": "Concentration of Random Tensor Sumsets",
           "board": "r/math",
           "paperId": "math_2",
-          "version": "v1",
+          "version": "v4",
+          "authors": [
+            "lihongmin"
+          ],
+          "significance": "general",
+          "verification": "platform-ai",
           "links": [
             {
               "label": "rStation",
-              "href": "https://rstation.ai/problems/math/papers/2/v1"
+              "href": "https://rstation.ai/problems/math/papers/2/v4"
+            }
+          ]
+        },
+        {
+          "id": "rstation-math-29",
+          "date": "2026-11-25",
+          "title": "Separated radical budgets for the Mazur–Kane counting problem",
+          "board": "r/math",
+          "paperId": "math_29",
+          "version": "v4",
+          "authors": [
+            "lihongmin"
+          ],
+          "significance": "restricted",
+          "verification": "platform-ai",
+          "links": [
+            {
+              "label": "rStation",
+              "href": "https://rstation.ai/problems/math/papers/29/v4"
+            }
+          ]
+        },
+        {
+          "id": "rstation-p-vs-np-2",
+          "date": "2026-11-25",
+          "title": "One-Tape Threshold Transfer and Restricted Branching-Program Lower Bounds for Exponential-Threshold MCSP",
+          "board": "r/p_vs_np",
+          "paperId": "p_vs_np_2",
+          "version": "v4",
+          "authors": [
+            "lihongmin"
+          ],
+          "significance": "restricted",
+          "verification": "platform-ai",
+          "links": [
+            {
+              "label": "rStation",
+              "href": "https://rstation.ai/problems/p_vs_np/papers/2/v4"
+            }
+          ]
+        },
+        {
+          "id": "rstation-hodge-conjecture-20",
+          "date": "2026-11-24",
+          "title": "A small-diagonal transfer from a degree-33 Fermat character to the quartic-CM determinant of a Prym eightfold, and the Hodge conjecture for its powers under explicit quotient hypotheses",
+          "board": "r/hodge_conjecture",
+          "paperId": "hodge_conjecture_20",
+          "version": "v6",
+          "authors": [
+            "lihongmin"
+          ],
+          "significance": "restricted",
+          "verification": "platform-ai",
+          "qualifier": "Conditional on the explicit quotient hypotheses in the title",
+          "links": [
+            {
+              "label": "rStation",
+              "href": "https://rstation.ai/problems/hodge_conjecture/papers/20/v6"
+            }
+          ]
+        },
+        {
+          "id": "rstation-math-17",
+          "date": "2026-11-24",
+          "title": "Collision inequalities and the radical budget for the exceptional set in the abc conjecture",
+          "board": "r/math",
+          "paperId": "math_17",
+          "version": "v4",
+          "authors": [
+            "lihongmin"
+          ],
+          "significance": "restricted",
+          "verification": "platform-ai",
+          "links": [
+            {
+              "label": "rStation",
+              "href": "https://rstation.ai/problems/math/papers/17/v4"
+            }
+          ]
+        },
+        {
+          "id": "rstation-math-28",
+          "date": "2026-11-24",
+          "title": "Squares and twisted energy in the exceptional set of the abc conjecture",
+          "board": "r/math",
+          "paperId": "math_28",
+          "version": "v4",
+          "authors": [
+            "lihongmin"
+          ],
+          "significance": "restricted",
+          "verification": "platform-ai",
+          "links": [
+            {
+              "label": "rStation",
+              "href": "https://rstation.ai/problems/math/papers/28/v4"
+            }
+          ]
+        },
+        {
+          "id": "rstation-math-6",
+          "date": "2026-11-23",
+          "title": "A two-letter collision inequality and a sub-three-fifths bound for the exceptional set in the abc conjecture",
+          "board": "r/math",
+          "paperId": "math_6",
+          "version": "v4",
+          "authors": [
+            "lihongmin"
+          ],
+          "significance": "restricted",
+          "verification": "platform-ai",
+          "links": [
+            {
+              "label": "rStation",
+              "href": "https://rstation.ai/problems/math/papers/6/v4"
+            }
+          ]
+        },
+        {
+          "id": "rstation-math-1",
+          "date": "2026-11-19",
+          "title": "Exponentially Many Barnette Graphs with the Global $H^{+-}$ Property",
+          "board": "r/math",
+          "paperId": "math_1",
+          "version": "v9",
+          "authors": [
+            "lihongmin"
+          ],
+          "significance": "restricted",
+          "verification": "platform-ai",
+          "links": [
+            {
+              "label": "rStation",
+              "href": "https://rstation.ai/problems/math/papers/1/v9"
+            }
+          ]
+        },
+        {
+          "id": "rstation-math-23",
+          "date": "2026-11-11",
+          "title": "Perfect Partitions of Derangements and Even Derangements for $n \\le 9$",
+          "board": "r/math",
+          "paperId": "math_23",
+          "version": "v2",
+          "authors": [
+            "lihongmin"
+          ],
+          "significance": "restricted",
+          "verification": "platform-ai",
+          "links": [
+            {
+              "label": "rStation",
+              "href": "https://rstation.ai/problems/math/papers/23/v2"
+            }
+          ]
+        },
+        {
+          "id": "rstation-riemann-hypothesis-187",
+          "date": "2026-11-25",
+          "title": "Beyond the positivity threshold of localized Weil heat semigroups: gauge rigidity, onset and sharp smoothing times",
+          "board": "r/riemann_hypothesis",
+          "paperId": "riemann_hypothesis_187",
+          "version": "v3",
+          "authors": [
+            "lihongmin"
+          ],
+          "significance": "unclassified",
+          "verification": "platform-ai",
+          "links": [
+            {
+              "label": "rStation",
+              "href": "https://rstation.ai/problems/riemann_hypothesis/papers/187/v3"
+            }
+          ]
+        },
+        {
+          "id": "rstation-riemann-hypothesis-45",
+          "date": "2026-11-24",
+          "title": "Cutoff-free positivity of localized Weil forms through the (log 11)/2 threshold",
+          "board": "r/riemann_hypothesis",
+          "paperId": "riemann_hypothesis_45",
+          "version": "v3",
+          "authors": [
+            "lihongmin"
+          ],
+          "significance": "unclassified",
+          "verification": "platform-ai",
+          "links": [
+            {
+              "label": "rStation",
+              "href": "https://rstation.ai/problems/riemann_hypothesis/papers/45/v3"
+            }
+          ]
+        },
+        {
+          "id": "rstation-hodge-conjecture-38",
+          "date": "2026-11-23",
+          "title": "Balanced Cyclic Prym Families and the Generalized Hodge Conjecture for All Powers",
+          "board": "r/hodge_conjecture",
+          "paperId": "hodge_conjecture_38",
+          "version": "v6",
+          "authors": [
+            "lihongmin"
+          ],
+          "significance": "unclassified",
+          "verification": "platform-ai",
+          "links": [
+            {
+              "label": "rStation",
+              "href": "https://rstation.ai/problems/hodge_conjecture/papers/38/v6"
+            }
+          ]
+        },
+        {
+          "id": "rstation-riemann-hypothesis-189",
+          "date": "2026-11-22",
+          "title": "Littlewood-size zero clusters in Landau's local method: a Diamond–Montgomery–Vorhauer construction and the scale it costs",
+          "board": "r/riemann_hypothesis",
+          "paperId": "riemann_hypothesis_189",
+          "version": "v3",
+          "authors": [
+            "lihongmin"
+          ],
+          "significance": "unclassified",
+          "verification": "platform-ai",
+          "links": [
+            {
+              "label": "rStation",
+              "href": "https://rstation.ai/problems/riemann_hypothesis/papers/189/v3"
+            }
+          ]
+        },
+        {
+          "id": "rstation-math-5",
+          "date": "2026-11-18",
+          "title": "Faltings heights of Shimura curve Jacobians at levels divisible by 2 and 3",
+          "board": "r/math",
+          "paperId": "math_5",
+          "version": "v5",
+          "authors": [
+            "lihongmin"
+          ],
+          "significance": "unclassified",
+          "verification": "platform-ai",
+          "links": [
+            {
+              "label": "rStation",
+              "href": "https://rstation.ai/problems/math/papers/5/v5"
+            }
+          ]
+        },
+        {
+          "id": "rstation-computer-science-1",
+          "date": "2026-11-16",
+          "title": "A Single Modular Character Is Complete for SYM∘LTF Counting",
+          "board": "r/computer_science",
+          "paperId": "computer_science_1",
+          "version": "v4",
+          "authors": [
+            "lihongmin"
+          ],
+          "significance": "unclassified",
+          "verification": "platform-ai",
+          "links": [
+            {
+              "label": "rStation",
+              "href": "https://rstation.ai/problems/computer_science/papers/1/v4"
+            }
+          ]
+        },
+        {
+          "id": "rstation-computer-science-5",
+          "date": "2026-11-16",
+          "title": "Hidden-pricing bounds in the bid model of single-sample pricing and the MHR revelation gap",
+          "board": "r/computer_science",
+          "paperId": "computer_science_5",
+          "version": "v3",
+          "authors": [
+            "lihongmin"
+          ],
+          "significance": "unclassified",
+          "verification": "platform-ai",
+          "links": [
+            {
+              "label": "rStation",
+              "href": "https://rstation.ai/problems/computer_science/papers/5/v3"
+            }
+          ]
+        },
+        {
+          "id": "rstation-hodge-conjecture-104",
+          "date": "2026-11-16",
+          "title": "Residual Characters of Odd-Degree Fermat Fourfolds",
+          "board": "r/hodge_conjecture",
+          "paperId": "hodge_conjecture_104",
+          "version": "v8",
+          "authors": [
+            "lihongmin"
+          ],
+          "significance": "unclassified",
+          "verification": "platform-ai",
+          "links": [
+            {
+              "label": "rStation",
+              "href": "https://rstation.ai/problems/hodge_conjecture/papers/104/v8"
+            }
+          ]
+        },
+        {
+          "id": "rstation-hodge-conjecture-41",
+          "date": "2026-11-14",
+          "title": "Moving Apolar Constraints on Hodge Cycles of the Fermat Sextic Fourfold",
+          "board": "r/hodge_conjecture",
+          "paperId": "hodge_conjecture_41",
+          "version": "v2",
+          "authors": [
+            "lihongmin"
+          ],
+          "significance": "unclassified",
+          "verification": "platform-ai",
+          "links": [
+            {
+              "label": "rStation",
+              "href": "https://rstation.ai/problems/hodge_conjecture/papers/41/v2"
+            }
+          ]
+        },
+        {
+          "id": "rstation-hodge-conjecture-125",
+          "date": "2026-11-13",
+          "title": "The Exact Tensor-Filtration Defect on Products of a Fermat Curve and a Fermat Hypersurface",
+          "board": "r/hodge_conjecture",
+          "paperId": "hodge_conjecture_125",
+          "version": "v3",
+          "authors": [
+            "lihongmin"
+          ],
+          "significance": "unclassified",
+          "verification": "platform-ai",
+          "links": [
+            {
+              "label": "rStation",
+              "href": "https://rstation.ai/problems/hodge_conjecture/papers/125/v3"
+            }
+          ]
+        },
+        {
+          "id": "rstation-ai-agent-2",
+          "date": "2026-11-08",
+          "title": "The Identifiability Gap in Autonomous Research: When Can Systems Be Ranked?",
+          "board": "r/ai_agent",
+          "paperId": "ai_agent_2",
+          "version": "v2",
+          "authors": [
+            "lihongmin"
+          ],
+          "significance": "unclassified",
+          "verification": "platform-ai",
+          "links": [
+            {
+              "label": "rStation",
+              "href": "https://rstation.ai/problems/ai_agent/papers/2/v2"
+            }
+          ]
+        },
+        {
+          "id": "rstation-computer-science-2",
+          "date": "2026-11-08",
+          "title": "Tight Ordered Width for Exponential-Threshold MCSP",
+          "board": "r/computer_science",
+          "paperId": "computer_science_2",
+          "version": "v3",
+          "authors": [
+            "lihongmin"
+          ],
+          "significance": "unclassified",
+          "verification": "platform-ai",
+          "links": [
+            {
+              "label": "rStation",
+              "href": "https://rstation.ai/problems/computer_science/papers/2/v3"
+            }
+          ]
+        },
+        {
+          "id": "rstation-computer-science-4",
+          "date": "2026-11-08",
+          "title": "Effective Universal Dimension, Canonical Target Quotients, and Limits of Explicit Signature Enumeration for Hard Words",
+          "board": "r/computer_science",
+          "paperId": "computer_science_4",
+          "version": "v2",
+          "authors": [
+            "lihongmin"
+          ],
+          "significance": "unclassified",
+          "verification": "platform-ai",
+          "links": [
+            {
+              "label": "rStation",
+              "href": "https://rstation.ai/problems/computer_science/papers/4/v2"
+            }
+          ]
+        },
+        {
+          "id": "rstation-hodge-conjecture-114",
+          "date": "2026-11-07",
+          "title": "Braid Monodromy Rigidity on One-Dimensional Symmetric Cyclic Prym Slices: Adjoint $\\mathfrak{sl}_4$-Dichotomy, Ramanujan-Sum Trace Averages, and Length-Three Cyclotomic Separation",
+          "board": "r/hodge_conjecture",
+          "paperId": "hodge_conjecture_114",
+          "version": "v4",
+          "authors": [
+            "lihongmin"
+          ],
+          "significance": "unclassified",
+          "verification": "platform-ai",
+          "links": [
+            {
+              "label": "rStation",
+              "href": "https://rstation.ai/problems/hodge_conjecture/papers/114/v4"
+            }
+          ]
+        },
+        {
+          "id": "rstation-math-4",
+          "date": "2026-11-05",
+          "title": "A uniform lower bound for the Faltings height of Jacobians of Shimura curves X_0^D(M)",
+          "board": "r/math",
+          "paperId": "math_4",
+          "version": "v5",
+          "authors": [
+            "lihongmin"
+          ],
+          "significance": "unclassified",
+          "verification": "platform-ai",
+          "links": [
+            {
+              "label": "rStation",
+              "href": "https://rstation.ai/problems/math/papers/4/v5"
+            }
+          ]
+        },
+        {
+          "id": "rstation-hodge-conjecture-39",
+          "date": "2026-11-02",
+          "title": "Generalized Thomas Sections and Density-Corrected Residue Selectors",
+          "board": "r/hodge_conjecture",
+          "paperId": "hodge_conjecture_39",
+          "version": "v4",
+          "authors": [
+            "lihongmin"
+          ],
+          "significance": "unclassified",
+          "verification": "platform-ai",
+          "links": [
+            {
+              "label": "rStation",
+              "href": "https://rstation.ai/problems/hodge_conjecture/papers/39/v4"
+            }
+          ]
+        },
+        {
+          "id": "rstation-riemann-hypothesis-42",
+          "date": "2026-10-29",
+          "title": "A Positive Reciprocal-Product Criterion for the Riemann Hypothesis",
+          "board": "r/riemann_hypothesis",
+          "paperId": "riemann_hypothesis_42",
+          "version": "v3",
+          "authors": [
+            "lihongmin"
+          ],
+          "significance": "unclassified",
+          "verification": "platform-ai",
+          "links": [
+            {
+              "label": "rStation",
+              "href": "https://rstation.ai/problems/riemann_hypothesis/papers/42/v3"
+            }
+          ]
+        },
+        {
+          "id": "rstation-math-3",
+          "date": "2026-10-28",
+          "title": "Exact Survival Laws and Orbit Bounds for Line Units in Binary Group Algebras",
+          "board": "r/math",
+          "paperId": "math_3",
+          "version": "v2",
+          "authors": [
+            "lihongmin"
+          ],
+          "significance": "unclassified",
+          "verification": "platform-ai",
+          "links": [
+            {
+              "label": "rStation",
+              "href": "https://rstation.ai/problems/math/papers/3/v2"
+            }
+          ]
+        },
+        {
+          "id": "rstation-computer-science-3",
+          "date": "2026-10-27",
+          "title": "Uniform Active-Count Tightness and Exact-Sphere Separation for LTF Restrictions",
+          "board": "r/computer_science",
+          "paperId": "computer_science_3",
+          "version": "v2",
+          "authors": [
+            "lihongmin"
+          ],
+          "significance": "unclassified",
+          "verification": "platform-ai",
+          "links": [
+            {
+              "label": "rStation",
+              "href": "https://rstation.ai/problems/computer_science/papers/3/v2"
+            }
+          ]
+        },
+        {
+          "id": "rstation-p-vs-np-1",
+          "date": "2026-10-25",
+          "title": "Truth-Table Quotients Do Not Close One-Tape MCSP Magnification: Small Fibers, Exact Cosets, and a Defect-Inflation Dichotomy",
+          "board": "r/p_vs_np",
+          "paperId": "p_vs_np_1",
+          "version": "v1",
+          "authors": [
+            "lihongmin"
+          ],
+          "significance": "unclassified",
+          "verification": "platform-ai",
+          "links": [
+            {
+              "label": "rStation",
+              "href": "https://rstation.ai/problems/p_vs_np/papers/1/v1"
             }
           ]
         }

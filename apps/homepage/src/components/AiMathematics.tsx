@@ -1,5 +1,6 @@
 import { ArrowUpRight } from "lucide-react";
 import { Fragment } from "react";
+import researchLabels from "../data/research-labels.json";
 import type { AiMathematics as AiMathematicsData } from "../data/profile";
 
 // Render the minimal inline TeX used in rStation titles (e.g. "$H^{+-}$").
@@ -19,8 +20,7 @@ export default function AiMathematics({ data }: { data: AiMathematicsData }) {
   return (
     <section className="editorial-section section-shell" id="ai-mathematics" aria-labelledby="ai-mathematics-heading">
       <div className="section-heading-row">
-        <p className="section-kicker">AI Mathematics / rStation</p>
-        <h2 id="ai-mathematics-heading">AI-generated mathematics</h2>
+        <h2 id="ai-mathematics-heading">AI-assisted research on rStation</h2>
       </div>
       <p className="ai-math-summary">
         {data.summary}{" "}
@@ -34,8 +34,13 @@ export default function AiMathematics({ data }: { data: AiMathematicsData }) {
             <div className="publication-copy">
               <h3>{renderMathTitle(item.title)}</h3>
               <p>
-                rStation {item.board} · {item.paperId} {item.version} · Accepted (platform review)
+                {item.board} · {item.version} · Accepted on rStation
+                {" · " + researchLabels.significance[item.significance ?? "unclassified"][0]}
                 {item.qualifier ? ` · ${item.qualifier}` : ""}
+              </p>
+              <p>
+                Verification · {researchLabels.verification[item.verification ?? "platform-ai"][0]}
+                {item.authors?.length ? ` · ${item.authors.join(", ")}` : ""}
               </p>
             </div>
             <div className="link-cluster">
