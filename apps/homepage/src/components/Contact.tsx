@@ -16,7 +16,7 @@ export default function Contact({ profile }: { profile: Profile }) {
         </div>
       </div>
       <footer className="site-footer section-shell">
-        <p>{profile.name}</p><p>Institute of Science Tokyo · The University of Tokyo</p><p>Last updated {profile.lastUpdated}</p>
+        <p><small>Automatically updated by AI · 由 AI 自动更新</small></p><p>{profile.name}</p><p>Institute of Science Tokyo · The University of Tokyo</p><p>Last updated {profile.lastUpdated}</p>
       </footer>
     </section>
   );
