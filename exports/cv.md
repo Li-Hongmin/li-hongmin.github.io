@@ -48,6 +48,14 @@
 
 ---
 
+## Open research projects
+
+- **[Open Math Agents](https://github.com/Li-Hongmin/open-math-agents)** — A collection of mathematical problems for AI agents, including Lean 4 statements for machine-checked proofs.
+- **[Corpus Atlas](https://github.com/Li-Hongmin/corpus-atlas)** — A local research workspace that connects individual claims to their sources, timestamps and supporting evidence.
+- **[Amazing Riemann Hypothesis](https://github.com/Li-Hongmin/amazing-riemann-hypothesis)** — An annotated guide to public proof claims about the Riemann hypothesis and the sources behind them.
+
+---
+
 ## Publications
 
 ### Books

@@ -18,6 +18,7 @@
         "awards": { "type": "array", "items": { "$ref": "#/$defs/timelineItem" } },
         "education": { "type": "array", "items": { "$ref": "#/$defs/timelineItem" } },
         "peerReview": { "type": "array", "items": { "$ref": "#/$defs/timelineItem" } },
+        "openProjects": {"type":"array","items":{"type":"object","required":["id","title","eyebrow","summary","href"]}},
         "researchInterests": { "type": "array", "items": { "type": "string" } },
         "skills": { "type": "object", "additionalProperties": { "type": "array", "items": { "type": "string" } } },
         "aiMathematics": {

@@ -1,3 +1,5 @@
+import source from "../generated/profile.json";
+
 export type ProjectLink = {
   label: string;
   href: string;
@@ -30,6 +32,7 @@ export const projects: readonly ProjectSummary[] = [
       { label: "Framework paper", href: "https://arxiv.org/abs/2606.31273" },
     ],
   },
+  ...source.openProjects.map(p => ({ ...p, status: "Public repository", external: true, links: [{ label: "GitHub", href: p.href }] })),
   {
     id: "conditional-perturbation-benchmarking",
     title: "Conditional Perturbation Benchmarking",

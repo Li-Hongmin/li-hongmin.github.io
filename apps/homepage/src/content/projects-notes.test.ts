@@ -5,7 +5,7 @@ import { researchNotes } from "./notes";
 describe("public projects and research notes", () => {
   it("leads with AlphaScience and keeps all project links public", () => {
     expect(projects[0]).toMatchObject({ id: "alphascience", href: "/projects/alphascience/" });
-    expect(projects).toHaveLength(4);
+    expect(projects).toHaveLength(7);
     for (const project of projects) {
       expect(project.summary.length).toBeGreaterThan(80);
       expect(project.signals.length).toBeGreaterThanOrEqual(3);

@@ -7,6 +7,44 @@
   "statement": "I build computational systems that turn scientific questions into testable, reproducible discoveries.",
   "vision": "Scientific AI should turn ambitious questions into evidence others can test.",
   "affiliation": "Researcher at the Institute of Science Tokyo and Guest Researcher at The University of Tokyo.",
+  "openProjects": [
+    {
+      "id": "open-math-agents",
+      "title": "Open Math Agents",
+      "eyebrow": "Formal mathematics",
+      "signals": [
+        "Lean 4",
+        "AI agents",
+        "Proof checking"
+      ],
+      "summary": "A collection of mathematical problems for AI agents, including Lean 4 statements for machine-checked proofs.",
+      "href": "https://github.com/Li-Hongmin/open-math-agents"
+    },
+    {
+      "id": "corpus-atlas",
+      "title": "Corpus Atlas",
+      "eyebrow": "Research software",
+      "signals": [
+        "Source tracking",
+        "Claims",
+        "Evidence"
+      ],
+      "summary": "A local research workspace that connects individual claims to their sources, timestamps and supporting evidence.",
+      "href": "https://github.com/Li-Hongmin/corpus-atlas"
+    },
+    {
+      "id": "amazing-riemann-hypothesis",
+      "title": "Amazing Riemann Hypothesis",
+      "eyebrow": "Open book",
+      "signals": [
+        "RH",
+        "Public sources",
+        "Markdown"
+      ],
+      "summary": "An annotated guide to public proof claims about the Riemann hypothesis and the sources behind them.",
+      "href": "https://github.com/Li-Hongmin/amazing-riemann-hypothesis"
+    }
+  ],
   "publications": [
     {
       "id": "calibration-turn-ai-assisted-research",
