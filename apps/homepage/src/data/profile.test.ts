@@ -37,6 +37,7 @@ describe("profile data", () => {
       links: [
         { label: "arXiv", href: "https://arxiv.org/abs/2606.31273" },
         { label: "Code & artifacts", href: "https://github.com/Li-Hongmin/calibration-turn-ai-assisted-research" },
+        { label: "XSci preprint / DOI", href: "https://doi.org/10.66977/xsci.2611.005v" },
       ],
       featured: true,
     });
