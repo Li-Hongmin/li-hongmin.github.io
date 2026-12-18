@@ -236,6 +236,10 @@
       "venue": "Intelligent Data Analysis",
       "links": [
         {
+          "label": "DOI",
+          "href": "https://doi.org/10.3233/ida-216240"
+        },
+        {
           "label": "arXiv",
           "href": "https://arxiv.org/abs/2106.09852"
         },
@@ -282,6 +286,10 @@
       "title": "Ensemble Learning for Spectral Clustering",
       "venue": "ICDM 2020",
       "links": [
+        {
+          "label": "DOI",
+          "href": "https://doi.org/10.1109/icdm50108.2020.00131"
+        },
         {
           "label": "PDF",
           "href": "https://www.researchgate.net/publication/351374294_Ensemble_Learning_for_Spectral_Clustering_in_ICDM_2020"

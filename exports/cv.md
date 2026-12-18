@@ -125,7 +125,7 @@ Mathematical manuscripts produced autonomously by AI systems under my direction 
 
 - **2026.09** | Hongmin Li, Goro Terai, Takumi Otagaki, Kiyoshi Asai. *“Gradient-based Optimization for mRNA Sequence Design”*. Bioinformatics. [Journal / DOI](https://doi.org/10.1093/bioinformatics/btag667), [Preprint](https://doi.org/10.1101/2025.10.22.683691), [Code](https://github.com/Li-Hongmin/ID3)
 
-- **2023.1** | Hongmin Li, Xiucai Ye, Akira Imakura, Tetsuya Sakurai. *“LSEC: Large-scale spectral ensemble clustering”*. Intelligent Data Analysis. [arXiv](https://arxiv.org/abs/2106.09852), [Code](https://github.com/Li-Hongmin/MyPaperWithCode/blob/main/Large-scale_spectral_ensemble_clustering)
+- **2023.1** | Hongmin Li, Xiucai Ye, Akira Imakura, Tetsuya Sakurai. *“LSEC: Large-scale spectral ensemble clustering”*. Intelligent Data Analysis. [DOI](https://doi.org/10.3233/ida-216240), [arXiv](https://arxiv.org/abs/2106.09852), [Code](https://github.com/Li-Hongmin/MyPaperWithCode/blob/main/Large-scale_spectral_ensemble_clustering)
 
 - **2022.8** | Hongmin Li, Xiucai Ye, Akira Imakura, Tetsuya Sakurai. *“Divide-and-conquer based Large-Scale Spectral Clustering”*. Neurocomputing. [Preprint](http://dx.doi.org/10.13140/RG.2.2.15207.37281), [Code](https://github.com/Li-Hongmin/MyPaperWithCode/tree/main/Divide-and-conquer-based-Large-Scale-Spectral-Clustering)
 
@@ -137,7 +137,7 @@ Mathematical manuscripts produced autonomously by AI systems under my direction 
 
 ### Conference Papers
 
-- **2020.11** | Hongmin Li, Xiucai Ye, Akira Imakura, Tetsuya Sakurai. *“Ensemble Learning for Spectral Clustering”*. ICDM 2020. [PDF](https://www.researchgate.net/publication/351374294_Ensemble_Learning_for_Spectral_Clustering_in_ICDM_2020), [Code](https://github.com/Li-Hongmin/MyPaperWithCode/tree/main/Ensemble-Learning-for-Spectral-Clustering)
+- **2020.11** | Hongmin Li, Xiucai Ye, Akira Imakura, Tetsuya Sakurai. *“Ensemble Learning for Spectral Clustering”*. ICDM 2020. [DOI](https://doi.org/10.1109/icdm50108.2020.00131), [PDF](https://www.researchgate.net/publication/351374294_Ensemble_Learning_for_Spectral_Clustering_in_ICDM_2020), [Code](https://github.com/Li-Hongmin/MyPaperWithCode/tree/main/Ensemble-Learning-for-Spectral-Clustering)
 
 - **2020.7** | Hongmin Li, Xiucai Ye, Akira Imakura, Tetsuya Sakurai. *“Hubness-based Sampling Method for Nyström Spectral Clustering”*. IJCNN 2020. [Link](http://dx.doi.org/10.1109/IJCNN48605.2020.9207089)
 

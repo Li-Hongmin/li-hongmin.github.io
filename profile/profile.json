@@ -14,7 +14,11 @@
         "id": "open-math-agents",
         "title": "Open Math Agents",
         "eyebrow": "Formal mathematics",
-        "signals": ["Lean 4", "AI agents", "Proof checking"],
+        "signals": [
+          "Lean 4",
+          "AI agents",
+          "Proof checking"
+        ],
         "summary": "A collection of mathematical problems for AI agents, including Lean 4 statements for machine-checked proofs.",
         "href": "https://github.com/Li-Hongmin/open-math-agents"
       },
@@ -22,7 +26,11 @@
         "id": "corpus-atlas",
         "title": "Corpus Atlas",
         "eyebrow": "Research software",
-        "signals": ["Source tracking", "Claims", "Evidence"],
+        "signals": [
+          "Source tracking",
+          "Claims",
+          "Evidence"
+        ],
         "summary": "A local research workspace that connects individual claims to their sources, timestamps and supporting evidence.",
         "href": "https://github.com/Li-Hongmin/corpus-atlas"
       },
@@ -30,7 +38,11 @@
         "id": "amazing-riemann-hypothesis",
         "title": "Amazing Riemann Hypothesis",
         "eyebrow": "Open book",
-        "signals": ["RH", "Public sources", "Markdown"],
+        "signals": [
+          "RH",
+          "Public sources",
+          "Markdown"
+        ],
         "summary": "An annotated guide to public proof claims about the Riemann hypothesis and the sources behind them.",
         "href": "https://github.com/Li-Hongmin/amazing-riemann-hypothesis"
       }
@@ -293,6 +305,10 @@
         "venue": "Intelligent Data Analysis",
         "links": [
           {
+            "label": "DOI",
+            "href": "https://doi.org/10.3233/ida-216240"
+          },
+          {
             "label": "arXiv",
             "href": "https://arxiv.org/abs/2106.09852"
           },
@@ -360,6 +376,10 @@
         "title": "Ensemble Learning for Spectral Clustering",
         "venue": "ICDM 2020",
         "links": [
+          {
+            "label": "DOI",
+            "href": "https://doi.org/10.1109/icdm50108.2020.00131"
+          },
           {
             "label": "PDF",
             "href": "https://www.researchgate.net/publication/351374294_Ensemble_Learning_for_Spectral_Clustering_in_ICDM_2020"
