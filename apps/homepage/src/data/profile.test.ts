@@ -2,8 +2,8 @@ import { describe, expect, it } from "vitest";
 import { profile } from "./profile";
 
 describe("profile data", () => {
-  it("reports the July 2026 content refresh in the footer metadata", () => {
-    expect(profile.lastUpdated).toBe("July 2026");
+  it("reports the December 2026 content refresh in the footer metadata", () => {
+    expect(profile.lastUpdated).toBe("December 2026");
   });
 
   it("preserves the verified identity and content counts", () => {

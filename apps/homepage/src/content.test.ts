@@ -42,6 +42,6 @@ describe("generated public record", () => {
   it("serves Calibration Turn and the current funding record from generated JSON", () => {
     expect(profile.publications[0].title).toBe(calibrationTitle);
     expect(profile.grants.filter((item) => item.id === "google-cloud-tpu-builders-2026")).toHaveLength(1);
-    expect(profile.lastUpdated).toBe("July 2026");
+    expect(profile.lastUpdated).toBe("December 2026");
   });
 });

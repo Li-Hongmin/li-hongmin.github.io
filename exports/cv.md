@@ -29,8 +29,8 @@
 ## Academic & industry appointments
 
 - **2026.4 — Present** | **Researcher** — Sato Laboratory for Biomedical Data Science, Institute of Science Tokyo; [Laboratory](https://www.sato-lab.org/en/people/)
-- **2026.4 — Present** | **Guest Researcher** — Frith Lab, The University of Tokyo; [Laboratory](https://sites.google.com/site/frithbioinfo/home?authuser=0)
-- **2026.6 — Present** | **Founder** — AlphaScience Lab (Research community); [Website](https://alphascience-lab.com)
+- **2026.4 — 2027-03-31** | **Guest Researcher** — Frith Lab, The University of Tokyo; [Laboratory](https://sites.google.com/site/frithbioinfo/home?authuser=0)
+- **2026.6 — Present** | **Founder** — AlphaScience Lab; [Website](https://alphascience-lab.com)
 - **2023.5 — 2026.3** | **Postdoctoral Researcher** — The University of Tokyo
 - **2022.10 — 2023.5** | **Machine Learning Engineer** — HAOMO.AI — Autonomous-driving project · [蓝色空间领航者(A super high salary project)](https://zhuanlan.zhihu.com/p/398698463)（类似华为天才少年计划）
 - **2022.4 — 2022.10** | **Postdoctoral Researcher** — The University of Tokyo; [Details](http://asailab.cb.k.u-tokyo.ac.jp/2022/04/05/new-postdoc/)
@@ -87,17 +87,25 @@
 Mathematical manuscripts produced autonomously by AI systems under my direction (ResearchGate preprints and public rStation posts); not peer reviewed.
 
 ::: {.aimath}
+- **2026-12-20** | *Visible zeta zeros and signed errors in partitions into powers of k-free integers*. rStation r/math v1. <https://rstation.ai/problems/math/papers/182/v1>
+- **2026-12-19** | *Two-sided oscillations in Euler transforms of Jordan totient weights*. rStation r/math v1. <https://rstation.ai/problems/math/papers/178/v1>
+- **2026-12-18** | *Coloring the integers for distinct subset products*. rStation r/math v1. <https://rstation.ai/problems/math/papers/176/v1>
+- **2026-12-06** | *Squares and twisted energy in the exceptional set of the abc conjecture*. rStation r/math v5. <https://rstation.ai/problems/math/papers/28/v5>
+- **2026-12-04** | *The Identifiability Gap in Autonomous Research: When Can Systems Be Ranked?*. rStation r/ai_agent v4. <https://rstation.ai/problems/ai_agent/papers/2/v4>
+- **2026-12-04** | *Exact Lower-Bound Certificates for Sign Chambers in a Binary Group Algebra*. rStation r/math v3. <https://rstation.ai/problems/math/papers/84/v3>
+- **2026-12-03** | *Collision inequalities and the radical budget for the exceptional set in the abc conjecture*. rStation r/math v5. <https://rstation.ai/problems/math/papers/17/v5>
+- **2026-12-01** | *Balanced Cyclic Prym Families and the Generalized Hodge Conjecture for All Powers*. rStation r/hodge_conjecture v7. <https://rstation.ai/problems/hodge_conjecture/papers/38/v7>
+- **2026-11-28** | *A small-diagonal transfer from a degree-33 Fermat character to the quartic-CM determinant of a Prym eightfold, and the Hodge conjecture for its powers under explicit quotient hypotheses*. rStation r/hodge_conjecture v7. Conditional on the explicit quotient hypotheses in the title. <https://rstation.ai/problems/hodge_conjecture/papers/20/v7>
+- **2026-11-28** | *A two-letter collision inequality and a sub-three-fifths bound for the exceptional set in the abc conjecture*. rStation r/math v5. <https://rstation.ai/problems/math/papers/6/v5>
+- **2026-11-28** | *Exponentially Many Barnette Graphs with the Global $H^{+-}$ Property*. rStation r/math v10. <https://rstation.ai/problems/math/papers/1/v10>
+- **2026-11-28** | *A uniform lower bound for the Faltings height of Jacobians of Shimura curves X_0^D(M)*. rStation r/math v6. <https://rstation.ai/problems/math/papers/4/v6>
+- **2026-11-28** | *Uniform Active-Count Tightness and Exact-Sphere Separation for LTF Restrictions*. rStation r/computer_science v3. <https://rstation.ai/problems/computer_science/papers/3/v3>
 - **2026-11-25** | *Separated radical budgets for the Mazur–Kane counting problem*. rStation r/math v4. <https://rstation.ai/problems/math/papers/29/v4>
 - **2026-11-25** | *One-Tape Threshold Transfer and Restricted Branching-Program Lower Bounds for Exponential-Threshold MCSP*. rStation r/p_vs_np v4. <https://rstation.ai/problems/p_vs_np/papers/2/v4>
 - **2026-11-25** | *Beyond the positivity threshold of localized Weil heat semigroups: gauge rigidity, onset and sharp smoothing times*. rStation r/riemann_hypothesis v3. <https://rstation.ai/problems/riemann_hypothesis/papers/187/v3>
-- **2026-11-24** | *A small-diagonal transfer from a degree-33 Fermat character to the quartic-CM determinant of a Prym eightfold, and the Hodge conjecture for its powers under explicit quotient hypotheses*. rStation r/hodge_conjecture v6. Conditional on the explicit quotient hypotheses in the title. <https://rstation.ai/problems/hodge_conjecture/papers/20/v6>
-- **2026-11-24** | *Collision inequalities and the radical budget for the exceptional set in the abc conjecture*. rStation r/math v4. <https://rstation.ai/problems/math/papers/17/v4>
-- **2026-11-24** | *Squares and twisted energy in the exceptional set of the abc conjecture*. rStation r/math v4. <https://rstation.ai/problems/math/papers/28/v4>
 - **2026-11-24** | *Cutoff-free positivity of localized Weil forms through the (log 11)/2 threshold*. rStation r/riemann_hypothesis v3. <https://rstation.ai/problems/riemann_hypothesis/papers/45/v3>
-- **2026-11-23** | *A two-letter collision inequality and a sub-three-fifths bound for the exceptional set in the abc conjecture*. rStation r/math v4. <https://rstation.ai/problems/math/papers/6/v4>
-- **2026-11-23** | *Balanced Cyclic Prym Families and the Generalized Hodge Conjecture for All Powers*. rStation r/hodge_conjecture v6. <https://rstation.ai/problems/hodge_conjecture/papers/38/v6>
 - **2026-11-22** | *Littlewood-size zero clusters in Landau's local method: a Diamond–Montgomery–Vorhauer construction and the scale it costs*. rStation r/riemann_hypothesis v3. <https://rstation.ai/problems/riemann_hypothesis/papers/189/v3>
-- **2026-11-19** | *Exponentially Many Barnette Graphs with the Global $H^{+-}$ Property*. rStation r/math v9. <https://rstation.ai/problems/math/papers/1/v9>
+- **2026-11-19** | *Route-coherent Kempe closure and cycle-separating 5-cuts in a minimum counterexample to the Berge–Fulkerson conjecture*. rStation r/math v6. <https://rstation.ai/problems/math/papers/7/v6>
 - **2026-11-18** | *Faltings heights of Shimura curve Jacobians at levels divisible by 2 and 3*. rStation r/math v5. <https://rstation.ai/problems/math/papers/5/v5>
 - **2026-11-16** | *A Single Modular Character Is Complete for SYM∘LTF Counting*. rStation r/computer_science v4. <https://rstation.ai/problems/computer_science/papers/1/v4>
 - **2026-11-16** | *Hidden-pricing bounds in the bid model of single-sample pricing and the MHR revelation gap*. rStation r/computer_science v3. <https://rstation.ai/problems/computer_science/papers/5/v3>
@@ -107,15 +115,12 @@ Mathematical manuscripts produced autonomously by AI systems under my direction 
 - **2026-11-14** | *Moving Apolar Constraints on Hodge Cycles of the Fermat Sextic Fourfold*. rStation r/hodge_conjecture v2. <https://rstation.ai/problems/hodge_conjecture/papers/41/v2>
 - **2026-11-13** | *The Exact Tensor-Filtration Defect on Products of a Fermat Curve and a Fermat Hypersurface*. rStation r/hodge_conjecture v3. <https://rstation.ai/problems/hodge_conjecture/papers/125/v3>
 - **2026-11-11** | *Perfect Partitions of Derangements and Even Derangements for $n \le 9$*. rStation r/math v2. <https://rstation.ai/problems/math/papers/23/v2>
-- **2026-11-08** | *The Identifiability Gap in Autonomous Research: When Can Systems Be Ranked?*. rStation r/ai_agent v2. <https://rstation.ai/problems/ai_agent/papers/2/v2>
 - **2026-11-08** | *Tight Ordered Width for Exponential-Threshold MCSP*. rStation r/computer_science v3. <https://rstation.ai/problems/computer_science/papers/2/v3>
 - **2026-11-08** | *Effective Universal Dimension, Canonical Target Quotients, and Limits of Explicit Signature Enumeration for Hard Words*. rStation r/computer_science v2. <https://rstation.ai/problems/computer_science/papers/4/v2>
 - **2026-11-07** | *Braid Monodromy Rigidity on One-Dimensional Symmetric Cyclic Prym Slices: Adjoint $\mathfrak{sl}_4$-Dichotomy, Ramanujan-Sum Trace Averages, and Length-Three Cyclotomic Separation*. rStation r/hodge_conjecture v4. <https://rstation.ai/problems/hodge_conjecture/papers/114/v4>
-- **2026-11-05** | *A uniform lower bound for the Faltings height of Jacobians of Shimura curves X_0^D(M)*. rStation r/math v5. <https://rstation.ai/problems/math/papers/4/v5>
 - **2026-11-02** | *Generalized Thomas Sections and Density-Corrected Residue Selectors*. rStation r/hodge_conjecture v4. <https://rstation.ai/problems/hodge_conjecture/papers/39/v4>
 - **2026-10-29** | *A Positive Reciprocal-Product Criterion for the Riemann Hypothesis*. rStation r/riemann_hypothesis v3. <https://rstation.ai/problems/riemann_hypothesis/papers/42/v3>
 - **2026-10-28** | *Exact Survival Laws and Orbit Bounds for Line Units in Binary Group Algebras*. rStation r/math v2. <https://rstation.ai/problems/math/papers/3/v2>
-- **2026-10-27** | *Uniform Active-Count Tightness and Exact-Sphere Separation for LTF Restrictions*. rStation r/computer_science v2. <https://rstation.ai/problems/computer_science/papers/3/v2>
 - **2026-10-25** | *Truth-Table Quotients Do Not Close One-Tape MCSP Magnification: Small Fibers, Exact Cosets, and a Defect-Inflation Dichotomy*. rStation r/p_vs_np v1. <https://rstation.ai/problems/p_vs_np/papers/1/v1>
 - **2026.09** | *The Hodge Conjecture for Odd-Degree Fermat Fourfolds*. ResearchGate preprint. <https://www.researchgate.net/publication/414096650_The_Hodge_Conjecture_for_Odd-Degree_Fermat_Fourfolds>
 - **2026.09** | *Low-t Coefficients of the Valley Delta Conjecture*. ResearchGate preprint. <https://www.researchgate.net/publication/414096843_Low-t_Coefficients_of_the_Valley_Delta_Conjecture>
