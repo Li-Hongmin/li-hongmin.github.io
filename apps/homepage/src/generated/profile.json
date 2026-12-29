@@ -452,6 +452,18 @@
       "detail": "Six months of upgraded Google Antigravity access (Gemini 4 Argon, highest usage limits) for non-commercial research · through 2027.05"
     },
     {
+      "id": "openai-chatgpt-academic-2026-11",
+      "date": "2026.11",
+      "title": "OpenAI ChatGPT for Academic Researchers",
+      "detail": "3 Plus seats, 12 months"
+    },
+    {
+      "id": "openai-chatgpt-academic-2026-08",
+      "date": "2026.08",
+      "title": "OpenAI ChatGPT for Academic Researchers",
+      "detail": "5 Pro seats, 12 months"
+    },
+    {
       "id": "google-cloud-tpu-builders-2026",
       "date": "2026.06",
       "title": "Google Cloud TPU Builders Award",
